@@ -1,0 +1,45 @@
+
+header {
+    background-color: #A61C1C;
+}
+main {
+    background-color: #808080;
+}
+aside {
+    background-color: #808080;
+    border-color: white;
+}
+footer {
+    background-color: #A61C1C;
+}
+label {
+    background-color: #560301;
+    border-color: #808080;
+    color: white;
+}
+p {
+    color: white;
+}
+a {
+    color: white;
+    border-color: white;
+}
+a:hover {
+    background-color: #808080;
+}
+article {
+    background-color: #808080;
+    border-color: white;
+}
+input {
+    border-color: white;
+}
+textarea {
+    border-color: white;
+    color: white;
+}
+button {
+    background-color: #A61C1C;
+    color: white;
+    border-color: white;
+}
