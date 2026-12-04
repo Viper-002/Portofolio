@@ -14,9 +14,10 @@
     <meta name="description" content="Portfolio van Ilyas Rottier, student systeem- en
     netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
 
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-    <link rel="stylesheet" href="css/tailwind.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="css/tailwind.css"> -->
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
 </head>
 <body>
     <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b rounded-b-lg mb-4 bg-red-900">
@@ -28,11 +29,28 @@
                 <li>
                     <a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Home</p></a>
                 </li>
-                <li>
+                <li class="relative group">
                     <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-gray-950/40 hover:bg-blue-950/95 font-semibold"><p>Portfolio</p></a>
-                </li>
-                <li>
-                    <a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project</p></a>
+                    <ul class="absolute left-0 md:left-auto md:right-0 top-full z-50 hidden min-w-56 rounded-lg border border-gray-200 bg-gray-700/95 p-2 shadow group-hover:block group-focus-within:block">
+                        <li>
+                            <a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Zelfbouw PC</p></a>
+                        </li>
+                        <li>
+                            <a href="project2.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Dummy project</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 3</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 4</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 5</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 6</p></a>
+                        </li>
+                    </ul>
                 </li>
                 <li>
                     <a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Contact</p></a>
@@ -51,15 +69,15 @@
                     <div class="h-40 w-full bg-red-900">
                         <img src="assets/images/budget-pc.svg" alt="Zelfgebouwde budget pc" class="h-full w-full object-cover">
                     </div>
-                    <h2 class="mt-4 text-xl font-bold">Project 1</h2>
-                    <p class="mt-2">Korte beschrijving van project 1.</p>
+                    <h2 class="mt-4 text-xl font-bold">Zelfbouw PC</h2>
+                    <p class="mt-2">PC ineen gestoken en klaargemaakt voor gebruik.</p>
                     <a href="project.html" class="mt-3 inline-block border border-gray-200 rounded-lg hover:bg-blue-950/95 p-1"><p>Bekijk project</p></a>
                 </article>
                 <article class="border border-gray-200 rounded-lg p-4">
                     <div class="flex h-40 items-center justify-center bg-gray-200">Project afbeelding</div>
-                    <h2 class="mt-4 text-xl font-bold">Project 2</h2>
+                    <h2 class="mt-4 text-xl font-bold">Dummy project</h2>
                     <p class="mt-2">Korte beschrijving van project 2.</p>
-                    <a href="project.html" class="mt-3 inline-block border border-gray-200 rounded-lg hover:bg-blue-950/95 p-1"><p>Bekijk project</p></a>
+                    <a href="project2.html" class="mt-3 inline-block border border-gray-200 rounded-lg hover:bg-blue-950/95 p-1"><p>Bekijk project</p></a>
                 </article>
                 <article class="border border-gray-200 rounded-lg p-4">
                     <div class="flex h-40 items-center justify-center bg-gray-200">Project afbeelding</div>
@@ -92,7 +110,7 @@
     </main>
     <footer class="mx-auto max-w-6xl mt-8 border-t rounded-t-lg bg-red-900">
         <div class=" p-4 text-sm">
-            <p>© 2026 Ilyas Rottier - portfolio</p>
+            <p><small>&copy; <span data-jaar>2026</span> Ilyas Rottier</small></p>
         </div>
     </footer>
 </body>

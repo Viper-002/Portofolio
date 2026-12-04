@@ -1,0 +1,52 @@
+{
+    "projecten": [
+        {
+            "naam": "Zelfbouw PC",
+            "type": "Computer",
+            "merk": "Meerdere",
+            "status": "Voltooid",
+            "locatie": "Stabroek",
+            "beschrijving": "Een PC zelf ineen gestoken en ingesteld voor gebruik."
+        },
+        {
+            "naam": "Dummy project",
+            "type": "/",
+            "merk": "/",
+            "status": "/",
+            "locatie": "/",
+            "beschrijving": "/"
+        },
+        {
+            "naam": "Project 03",
+            "type": "/",
+            "merk": "/",
+            "status": "/",
+            "locatie": "/",
+            "beschrijving": "/"
+        },
+        {
+            "naam": "Project 04",
+            "type": "/",
+            "merk": "/",
+            "status": "/",
+            "locatie": "/",
+            "beschrijving": "/"
+        },
+        {
+            "naam": "Project 05",
+            "type": "/",
+            "merk": "/",
+            "status": "/",
+            "locatie": "/",
+            "beschrijving": "/"
+        },
+        {
+            "naam": "Project 06",
+            "type": "/",
+            "merk": "/",
+            "status": "/",
+            "locatie": "/",
+            "beschrijving": "/"
+        }
+    ]
+}

@@ -14,11 +14,20 @@
     <meta name="description" content="Portfolio van Ilyas Rottier, student systeem- en
     netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
 
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-    <link rel="stylesheet" href="css/tailwind.css">
+    <script defer>
+        fetch("json/projecten.json")
+        .then(response => response.json())
+        .then(data => console.log(data.projecten[0].naam));
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="css/tailwind.css"> -->
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+    <script defer src="js/project.js"></script>
 </head>
-<body>
+<body data-huidig-project="Zelfbouw PC">
     <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b rounded-b-lg mb-4 bg-red-900">
         <a href="index.html"><img src="assets/images/logo-portofolio.png" alt="" width="640" height="400" class="w-20 h-16 rounded-lg"></a>
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
@@ -28,11 +37,28 @@
                 <li>
                     <a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Home</p></a>
                 </li>
-                <li>
+                <li class="relative group">
                     <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Portfolio</p></a>
-                </li>
-                <li>
-                    <a href="project.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-gray-950/40 hover:bg-blue-950/95 font-semibold"><p>Project</p></a>
+                    <ul class="absolute left-0 md:left-auto md:right-0 top-full z-50 hidden min-w-56 rounded-lg border border-gray-200 bg-gray-700/95 p-2 shadow group-hover:block group-focus-within:block">
+                        <li>
+                            <a href="project.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-red-900 hover:bg-blue-950/95"><p>Zelfbouw PC</p></a>
+                        </li>
+                        <li>
+                            <a href="project2.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Dummy project</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 3</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 4</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 5</p></a>
+                        </li>
+                        <li>
+                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 6</p></a>
+                        </li>
+                    </ul>
                 </li>
                 <li>
                     <a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Contact</p></a>
@@ -71,7 +97,8 @@
             </section>
             <aside class="border border-gray-200 p-4 rounded-lg">
                 <h2 class="text-xl font-bold">Gerelateerde projecten</h2>
-                <article class="mt-4 flex gap-3 border-b border-gray-200 pb-4">
+
+                <!-- <article class="mt-4 flex gap-3 border-b border-gray-200 pb-4">
                     <div class="flex h-16 w-16 shrink-0 items-center justify-center bg-gray-200">Img</div>
                     <div>
                         <h3 class="font-bold">Project 2</h3>
@@ -105,13 +132,25 @@
                         <h3 class="font-bold">Project 6</h3>
                         <p class="text-sm">Korte omschrijving.</p>
                     </div>
-                </article>
+                </article> -->
+                <p id="melding" role="status" class="mt-4 text-gray-700">Even geduld…</p>
+                <div id="lijst" class="mt-4 space-y-3"></div>
+                <template id="sjabloon">
+                    <details class="text-white rounded-lg border border-gray-300 p-4">
+                        <summary class="cursor-pointer font-bold" data-veld="naam"></summary>
+                        <p class="mt-2" data-veld="beschrijving"></p>
+                        <p class="mt-2 text-sm text-gray-700">Type: <span data-veld="type"></span></p>
+                        <p class="text-sm text-gray-700">Status: <span data-veld="status"></span></p>
+                        <p class="text-sm text-gray-700">Merk: <span data-veld="merk"></span></p>
+                        <p class="text-sm text-gray-700">Locatie: <span data-veld="locatie"></span></p>
+                    </details>
+                </template>
             </aside>
         </div>
     </main>
     <footer class="mx-auto max-w-6xl mt-8 border-t rounded-t-lg bg-red-900">
         <div class="p-4 text-sm">
-            <p>© 2026 Ilyas Rottier - portfolio</p>
+            <p><small>&copy; <span data-jaar>2026</span> Ilyas Rottier</small></p>
         </div>
     </footer>
 </body>

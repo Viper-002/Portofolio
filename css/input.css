@@ -1,1 +1,2 @@
 @import "tailwindcss";
+/* npx @tailwindcss/cli -i css/input.css -o css/tailwind.css --watch --minify */
