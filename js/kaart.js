@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.3322, 4.3708], 12);
+const kaart = L.map("kaart").setView([51.3322, 4.3708], 9);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
@@ -16,4 +16,4 @@ L.marker([51.3322, 4.3708], {icon: logo, alt:"Stabroek", title: "Stabroek"})
     .addTo(kaart)
     .bindPopup("Stabroek");
 
-L.rectangle([[51.3122, 4.3408], [51.3522, 4.4008]], { color: "#e60005", weight: 2 }).addTo(kaart);
+// L.rectangle([[51.3122, 4.3408], [51.3522, 4.4008]], { color: "#e60005", weight: 2 }).addTo(kaart);

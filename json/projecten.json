@@ -6,15 +6,17 @@
             "merk": "Meerdere",
             "status": "Voltooid",
             "locatie": "Stabroek",
-            "beschrijving": "Een PC zelf ineen gestoken en ingesteld voor gebruik."
+            "beschrijving": "Een PC zelf ineen gestoken en ingesteld voor gebruik.",
+            "url": "project.html"
         },
         {
-            "naam": "Dummy project",
+            "naam": "Project 02",
             "type": "/",
             "merk": "/",
             "status": "/",
             "locatie": "/",
-            "beschrijving": "/"
+            "beschrijving": "/",
+            "url": "project2.html"
         },
         {
             "naam": "Project 03",
@@ -22,7 +24,8 @@
             "merk": "/",
             "status": "/",
             "locatie": "/",
-            "beschrijving": "/"
+            "beschrijving": "/",
+            "url": "project3.html"
         },
         {
             "naam": "Project 04",
@@ -30,7 +33,8 @@
             "merk": "/",
             "status": "/",
             "locatie": "/",
-            "beschrijving": "/"
+            "beschrijving": "/",
+            "url": "project4.html"
         },
         {
             "naam": "Project 05",
@@ -38,7 +42,8 @@
             "merk": "/",
             "status": "/",
             "locatie": "/",
-            "beschrijving": "/"
+            "beschrijving": "/",
+            "url": "project5.html"
         },
         {
             "naam": "Project 06",
@@ -46,7 +51,8 @@
             "merk": "/",
             "status": "/",
             "locatie": "/",
-            "beschrijving": "/"
+            "beschrijving": "/",
+            "url": "project6.html"
         }
     ]
 }

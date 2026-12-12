@@ -1,11 +1,5 @@
 
 
-// for (const project of data.projecten) {
-//     if (project.status === "actief") {
-//         console.log(apparaat.naam);
-//     }
-// }
-
 
 const melding = document.getElementById("melding");
 const lijst = document.getElementById("lijst");
@@ -33,6 +27,7 @@ fetch("json/projecten.json")
             kaartje.querySelector('[data-veld="status"]').textContent = project.status;
             kaartje.querySelector('[data-veld="locatie"]').textContent = project.locatie;
             // kaartje.querySelector('[data-veld="locatie"]').textContent = "gebouw " + project.locatie.gebouw + ", " + project.locatie.lokaal;
+            kaartje.querySelector('[data-veld="link"]').href = project.url;
             lijst.append(kaartje);
         }
     })

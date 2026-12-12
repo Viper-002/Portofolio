@@ -14,23 +14,17 @@
     <meta name="description" content="Portfolio van Ilyas Rottier, student systeem- en
     netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
 
-    <script defer>
-        fetch("json/projecten.json")
-        .then(response => response.json())
-        .then(data => console.log(data.projecten[0].naam));
-    </script>
-
-
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- <link rel="stylesheet" href="css/tailwind.css"> -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
     <script defer src="js/project.js"></script>
 </head>
-<body data-huidig-project="Dummy project">
+<body data-huidig-project="Project 02">
+    <a href="#" aria-label="Terug naar boven" class="fixed bottom-6 right-6 flex size-10 items-center justify-center rounded-full bg-red-900 text-white shadow-lg transition hover:bg-blue-200/95 hover:text-black">↑</a>
     <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b rounded-b-lg mb-4 bg-red-900">
-        <a href="index.html"><img src="assets/images/logo-portofolio.png" alt="" width="640" height="400" class="w-20 h-16 rounded-lg"></a>
-        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+        <a href="index.html"><img src="assets/images/Logo-portofolio.webp" alt="Logo Ilyas Rottier" width="640" height="400" class="w-20 h-16 rounded-lg"></a>
+        <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden"/>
         <label for="menu-knop" class="cursor-pointer border rounded-lg bg-gray-700/95 hover:bg-blue-950/95 px-3 py-2 peer-focusvisible:outline-2 md:hidden"><p>Menu</p></label>
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-2">
@@ -41,22 +35,22 @@
                     <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Portfolio</p></a>
                     <ul class="absolute left-0 md:left-auto md:right-0 top-full z-50 hidden min-w-56 rounded-lg border border-gray-200 bg-gray-700/95 p-2 shadow group-hover:block group-focus-within:block">
                         <li>
-                            <a href="project.html" aria-current="page" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Zelfbouw PC</p></a>
+                            <a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Zelfbouw PC</p></a>
                         </li>
                         <li>
-                            <a href="project2.html" class="block px-3 py-2 rounded-lg bg-red-900 hover:bg-blue-950/95"><p>Dummy project</p></a>
+                            <a href="project2.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-red-900 hover:bg-blue-950/95"><p>Project 2</p></a>
                         </li>
                         <li>
-                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 3</p></a>
+                            <a href="project3.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 3</p></a>
                         </li>
                         <li>
-                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 4</p></a>
+                            <a href="project4.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 4</p></a>
                         </li>
                         <li>
-                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 5</p></a>
+                            <a href="project5.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 5</p></a>
                         </li>
                         <li>
-                            <a href="#" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 6</p></a>
+                            <a href="project6.html" class="block px-3 py-2 rounded-lg hover:bg-blue-950/95"><p>Project 6</p></a>
                         </li>
                     </ul>
                 </li>
@@ -70,25 +64,22 @@
         <div class="grid gap-6 lg:grid-cols-3">
             <section class="lg:col-span-2">
                 <div class="h-64 w-full bg-red-900">
-                    <img src="assets/images/budget-pc.svg" alt="Zelfgebouwde budget pc" class="h-full w-full object-cover">
+                    
                 </div>
-                <h1 class="mt-6 text-4xl font-bold">Dummy project</h1>
-                <p class="mt-4">Onlangs heb ik zelf een pc in elkaar gestoken, en dat bleek makkelijker en leuker dan verwacht. Mijn doel: een degelijke computer zonder een fortuin uit te geven.<br><br>
-                Ik bepaalde eerst mijn budget en gebruiksdoel, en zocht dan onderdelen die goed bij elkaar passen. Door prijzen te vergelijken, reviews te lezen en soms tweedehands te kopen, hield ik de kosten laag. Het monteren zelf ging stap voor stap, met alleen een schroevendraaier, wat geduld en een paar instructievideo's.<br><br>
-                Het resultaat: een pc die prima werkt voor dagelijks gebruik, goedkoper was dan een vergelijkbaar model in de winkel, en die ik later makkelijk kan upgraden. Twijfel je zelf? Probeer het gerust, met een goed plan is het voor bijna iedereen haalbaar.</p>
-                <p class="mt-3">Het project werd gemaakt met verschillende technieken en toont mijn aanpak en ontwerpkeuzes.</p>
+                <h1 class="mt-6 text-4xl font-bold">Project 2</h1>
+                <p class="mt-4">De nieuwste projecten komen weldra online.</p>
                 <div class="mt-6 grid gap-4 sm:grid-cols-3">
                     <div>
                         <h2 class="font-bold">Categorie</h2>
-                        <p>Hardware</p>
+                        <p>########</p>
                     </div>
                     <div>
                         <h2 class="font-bold">Gebruikte item's</h2>
-                        <p>USB(Windows), Schroevendraaier</p>
+                        <p>########</p>
                     </div>
                     <div>
                         <h2 class="font-bold">Jaar</h2>
-                        <p>2026</p>
+                        <p>########</p>
                     </div>
                 </div>
                 <div class="mt-6 flex flex-wrap gap-4">
@@ -136,13 +127,14 @@
                 <p id="melding" role="status" class="mt-4 text-gray-700">Even geduld…</p>
                 <div id="lijst" class="mt-4 space-y-3"></div>
                 <template id="sjabloon">
-                    <details class="text-white rounded-lg border border-gray-300 p-4">
+                    <details class="relative text-white rounded-lg border border-gray-300 p-4">
                         <summary class="cursor-pointer font-bold" data-veld="naam"></summary>
                         <p class="mt-2" data-veld="beschrijving"></p>
                         <p class="mt-2 text-sm text-gray-700">Type: <span data-veld="type"></span></p>
                         <p class="text-sm text-gray-700">Status: <span data-veld="status"></span></p>
                         <p class="text-sm text-gray-700">Merk: <span data-veld="merk"></span></p>
                         <p class="text-sm text-gray-700">Locatie: <span data-veld="locatie"></span></p>
+                        <a data-veld="link" class="absolute bottom-0 right-0 inline-block border border-gray-200 rounded-lg hover:bg-blue-950/95 p-2">Bekijk hier</a>
                     </details>
                 </template>
             </aside>
