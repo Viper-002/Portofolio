@@ -23,9 +23,9 @@
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script defer src="js/kaart.js"></script>
 </head>
-<body>
+<body class="flex min-h-dvh flex-col">
     <a href="#" aria-label="Terug naar boven" class="fixed bottom-6 left-6 flex size-10 items-center justify-center rounded-full bg-red-900 text-white shadow-lg transition hover:bg-blue-200/95 hover:text-black">↑</a>
-    <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b rounded-b-lg mb-4 bg-red-900">
+    <header class="w-full max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b rounded-b-lg mb-4 bg-red-900">
         <a href="index.html"><img src="assets/images/Logo-portofolio.webp" alt="Logo Ilyas Rottier" width="640" height="400" class="w-20 h-16 rounded-lg"></a>
         <input type="checkbox" id="menu-knop" class="peer sr-only md:hidden"/>
         <label for="menu-knop" class="cursor-pointer border rounded-lg bg-gray-700/95 hover:bg-blue-950/95 px-3 py-2 peer-focusvisible:outline-2 md:hidden"><p>Menu</p></label>
@@ -64,7 +64,7 @@
         </nav>
     </header>
     
-    <main class="mx-auto max-w-6xl p-4 rounded-lg bg-gray-700/95">
+    <main class="w-full flex-1 mx-auto max-w-6xl p-4 rounded-lg bg-gray-700/95">
 
         <section>
             <h1 class="text-4xl font-bold">Neem contact op</h1>
@@ -123,7 +123,7 @@
 
     </main>
 
-    <footer class="mx-auto max-w-6xl mt-8 border-t rounded-t-lg bg-red-900">
+    <footer class="w-full mx-auto max-w-6xl mt-8 border-t rounded-t-lg bg-red-900">
 
         <div class=" p-4 text-sm">
             <p><small>&copy; <span data-jaar>2026</span> Ilyas Rottier</small></p>
